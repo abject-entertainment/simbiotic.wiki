@@ -26,7 +26,7 @@ Throughout the documentation, some terms will be used regularly.  To be clear, t
 * simulation - This refers to the whole enchilada.  This includes the root system, all components, sub-systems, etc., as well as devices and controllers.
 * system - A set of components that together constitute an independent portion of a simulation.
 * component - An atomic object containing simulation-relevant data and/or logic. One component runs on exactly one device, though if the component contains a system of its own, that system may be further distributed.
-* device - A hardware device on which a simulation, system, or portion thereof is running.  None of the components of a system should rely on the topology of devices in the simulation, but may access properties of the device on which they are running if, for example, they are related to UI elements.
+* [ref/Device](device) - A hardware device on which a simulation, system, or portion thereof is running.  None of the components of a system should rely on the topology of devices in the simulation, but may access properties of the device on which they are running if, for example, they are related to UI elements.
 * controller - A meta-object used by the simulation to manage and communicate between devices.  These objects are not used by the simulation or its components, but run behind the scenes maintaining the network of devices.
 
 #### Data Addressing
