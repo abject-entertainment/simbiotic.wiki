@@ -12,3 +12,6 @@ In addition to addressing by device id, the master device is also reachable at `
 
 ## class SIMSlaveDevice
 This device is participating in another simulation.  It maintains a connection to the master device, but may also maintain connections with other slave devices for efficiency in communication.
+
+## class SIMDeviceController
+This controller is a singleton on each device.  On the master device, it manages connections to all the other devices, as well as coordinating load balancing as necessary.  On slave devices, it manages the connection to the master, as well as caching connections to other slaves.  In some cases, a slave device that hosts a component with its own system will also manage load balancing for that system.
