@@ -32,7 +32,7 @@ Throughout the documentation, some terms will be used regularly.  To be clear, t
 #### Data Addressing
 Every component can share data and expose methods, and other components can access it using data addressing.  Every component in every system has a path, and it's data members (including other components that it has relationships with) are accessed the same way.
 
-For example, the root simulation exists at the path "/".  If your simulation at the first level contains a collection of objects, one of which has the id "norman", it would be available at the path "/objects/norman".  If that object has a property called "location", a point in 2 dimensions, then components could access "/objects/norman/location/x".
+For example, the root simulation exists at the path `/`.  If your simulation at the first level contains a collection of objects called `objects`, one of which has the id `norman`, it would be available at the path `/objects/norman`.  If that object has a property called `location`, a point in 2 dimensions, then components could access `/objects/norman/location/x`.
 
 Components interface with each other by sending requests.  Each request includes the following elements:
 
